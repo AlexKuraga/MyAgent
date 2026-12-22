@@ -1,0 +1,14 @@
+{
+  "name": "UniTools World Recipes",
+  "version": "2.0.0",
+  "homepage": "https://theunitools.com/en/data",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "UniTools — theunitools.com",
+  "generatedAt": "2026-09-02",
+  "embeddingModel": "intfloat/multilingual-e5-small",
+  "recipeCount": 501,
+  "vectorStore": "lancedb",
+  "tableName": "unitools_recipes_v1_10e1e20886f2",
+  "generationId": "10e1e20886f24d608bfebf0a4169e1ca"
+}
